@@ -1,0 +1,40 @@
+/* src/index.css */
+@import "tailwindcss";
+
+
+@theme {
+  --font-trip: "TripSans", ui-sans-serif, system-ui;
+  --font-trip-mono: "TripSansMono", ui-monospace, monospace;
+}
+
+@font-face {
+  font-family: 'TripSans';
+  src: url('./assets/fonts/trip-sans.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'TripSans';
+  src: url('./assets/fonts/trip-sans-medium.otf') format('opentype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'TripSans';
+  src: url('./assets/fonts/trip-sans-bold.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'TripSansMono';
+  src: url('./assets/fonts/trip-sans-mono-regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
